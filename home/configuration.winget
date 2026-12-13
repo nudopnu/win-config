@@ -140,6 +140,6 @@ properties:
       directives:
         description: Install gradle
       settings:
-        id: Gradle.Gralde
+        id: Gradle.Gradle
         source: winget
         ensure: Present
