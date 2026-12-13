@@ -134,3 +134,12 @@ properties:
         id: Tailscale.Tailscale
         source: winget
         ensure: Present
+    
+    - resource: Microsoft.WinGet.DSC/WinGetPackage
+      id: gradle
+      directives:
+        description: Install gradle
+      settings:
+        id: Gradle.Gralde
+        source: winget
+        ensure: Present
