@@ -136,10 +136,10 @@ properties:
         ensure: Present
     
     - resource: Microsoft.WinGet.DSC/WinGetPackage
-      id: gradle
+      id: zig
       directives:
-        description: Install gradle
+        description: Install zig
       settings:
-        id: Gradle.Gradle
+        id: zig.zig
         source: winget
         ensure: Present
